@@ -15,3 +15,4 @@ for (const url of data.posts) {
 }
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "POSTS.json"), raw);
+// Entry for boost-x-daily-20261223-2000.
